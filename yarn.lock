@@ -10792,10 +10792,10 @@ node-releases@^2.0.19:
   resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.19.tgz#9e445a52950951ec4d177d843af370b411caf314"
   integrity sha512-xxOWJsBKtzAq7DY0J+DTzuz58K8e7sJbdgwkbMWQe8UYB6ekmsQ45q0M/tJDsGaZmbC+l7n57UV8Hl5tHxO9uw==
 
-node@^23.11.0:
-  version "23.11.0"
-  resolved "https://registry.yarnpkg.com/node/-/node-23.11.0.tgz#2b3da712b30589f3db71932ee5cb8cf25950bddd"
-  integrity sha512-IS7dwB4M8/iKCFuJVN4EQmMmpX1YLN/wLfkgcouPA99s9cQUpuUX7Ng0j0XIK+4Zhb4EhcDyea5P20hF26nVow==
+node@^26.15.1:
+  version "26.15.1"
+  resolved "https://registry.yarnpkg.com/node/-/node-26.15.1.tgz#236b339865e1a79b96d6d89bc02c00999a3606b7"
+  integrity sha512-9+xegYX8j43ppHYU3sUkuXiI8N10TLEgk0l3w78QocK/a29O3WLFmiLsY15ZTE38XyjWuLCEnhuuVJLLHojVhA==
   dependencies:
     node-bin-setup "^1.0.0"
 
